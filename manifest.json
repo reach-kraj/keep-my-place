@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Keep My Place",
+  "version": "1.0.0",
+  "description": "Returns to your spot in the YouTube feed when you open the Miniplayer.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["keep-my-place.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
